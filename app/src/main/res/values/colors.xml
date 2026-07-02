@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="item_background">#E3F2FD</color>
+    <color name="item_word_text">#0D47A1</color>
+    <color name="item_meaning_text">#37474F</color>
+    <color name="fab_color">#FF5722</color>
+</resources>
